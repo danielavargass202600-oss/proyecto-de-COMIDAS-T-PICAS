@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALMA Y SABOR</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>ALMA Y SABOR</h1>
+    <p>Recetas tradicionales de Bolivia</p>
+  </header>
+
+  <!-- NAVEGACIÓN -->
+  <nav>
+    <ul>
+      <li><a href="IMAGEN/CUÑAPE1.jpg">CUÑAPE</a></li>
+      <li><a href="#">EMPANADA DE QUESO</a></li>
+      <li><a href="#">MAJADITO DE CHARQUE</a></li>
+      <li><a href="#">Bebidas</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- RECETA 1: CUÑAPE -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🎂 Popular</span>
+        <img src="IMAGEN/CUÑAPE1.jpg" alt="CUÑAPE">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">CUÑAPE</h2>
+        <p class="receta-description">
+          Son pequeños panecillos de queso, muy populares como acompañamiento o merienda. 
+          Están hechos con queso fresco, almidón de mandioca y huevo, y se hornean hasta que 
+          quedan crujientes por fuera y suaves por dentro.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes1', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes1" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>500 gramos de fécula o almidón de mandioca (yuca)</li>
+            <li>450 gramos de queso medio curado</li>
+            <li>1 cucharada sopera de azúcar</li>
+            <li>1 cucharada postre de sal</li>
+            <li>1 huevo</li>
+            <li>1 cucharada sopera de mantequilla</li>
+            <li>1 taza de leche (240 ml)</li>
+            <li>1 cucharadita de polvo de hornear (opcional)</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 2: EMPANADA DE QUESO -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🧀 Clásico</span>
+        <img src="IMAGEN/EMPANADA.jpg" alt="Empanada de queso">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">EMPANADA DE QUESO</h2>
+        <p class="receta-description">
+          Un bocado irresistible de masa rellena con queso derretido.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes2', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes2" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Harina de trigo: 4 tazas</li>
+            <li>Mantequilla sin sal: 5 unidades</li>
+            <li>Yemas de huevo: 5 unidades</li>
+            <li>Sal: 1 cucharadita</li>
+            <li>Polvo para hornear: 4 cucharaditas</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 3: MAJADITO DE CHARQUE -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🥘 Tradicional</span>
+        <img src="IMAGEN/MAJADITO.jpg" alt="Majadito de charque">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">MAJADITO DE CHARQUE</h2>
+        <p class="receta-description">
+          Un plato de almuerzo delicioso y cultural de la gastronomía Boliviana.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes3', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes3" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Charque (carne seca) o carne de res</li>
+            <li>Arroz</li>
+            <li>Yuca</li>
+            <li>Plátano</li>
+            <li>Huevo</li>
+            <li>Cebolla, tomate, ajo</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 4: LOCRO DE GALLINA -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🍲 Reconfortante</span>
+        <img src="IMAGEN/LOCRO.jpg" alt="Locro de gallina">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">LOCRO DE GALLINA</h2>
+        <p class="receta-description">
+          Plato tradicional y reconfortante de la gastronomía andina. Su nombre viene del quechua "ruq ru".
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes4', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes4" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Gallina o pollo criollo</li>
+            <li>Arroz</li>
+            <li>Yuca</li>
+            <li>Papa</li>
+            <li>Cebolla, tomate, pimentón</li>
+            <li>Ajo, sal, comino</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 5: SALTEÑAS -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🥟 Famoso</span>
+        <img src="IMAGEN/SALTENA.jpg" alt="SALTEÑAS">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">SALTEÑAS</h2>
+        <p class="receta-description">
+          Las empanadas tradicionales más famosas del país.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes5', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes5" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Masa de harina de trigo</li>
+            <li>Relleno de carne de res, cerdo o pollo</li>
+            <li>Papas</li>
+            <li>Zanahorias</li>
+            <li>Arvejas</li>
+            <li>Huevo duro</li>
+            <li>Aceitunas</li>
+            <li>Pasas</li>
+            <li>Caldo de carne</li>
+            <li>Cebolla, ajo, ají y especias</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 6: AJÍ DE FIDEO -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🍜 Especial</span>
+        <img src="IMAGEN/AJI_FIDEO.jpg" alt="Ají de fideo">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">AJÍ DE FIDEO</h2>
+        <p class="receta-description">
+          Plato tradicional boliviano con fideos en salsa de ají.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes6', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes6" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Fideos</li>
+            <li>Caldo de carne</li>
+            <li>Colitas de vaca o costillas de cerdo</li>
+            <li>Chuños</li>
+            <li>Papas</li>
+            <li>Ají colorado</li>
+            <li>Cebolla, ajo, sal y especias</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 7: HUMINTAS -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🌽 Ecológico</span>
+        <img src="IMAGEN/HUMINTA.jpg" alt="HUMINTAS">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">HUMINTAS</h2>
+        <p class="receta-description">
+          Similar a los tamales, elaborados con maíz tierno envueltos en hojas de maíz.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes7', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes7" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Maíz tierno</li>
+            <li>Queso</li>
+            <li>Manteca</li>
+            <li>Azúcar</li>
+            <li>Sal</li>
+            <li>Hojas de maíz</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 8: CHICHARRÓN CRUCEÑO -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🍖 Fritura</span>
+        <img src="IMAGEN/CHICHARRON.jpg" alt="Chicharrón cruceño">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">CHICHARRÓN CRUCEÑO</h2>
+        <p class="receta-description">
+          Carne de cerdo frita en su propia grasa, muy popular en ferias.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes8', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes8" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Trocitos de cerdo</li>
+            <li>Grasa de cerdo</li>
+            <li>Sal</li>
+            <li>Ajo</li>
+            <li>Comino y orégano</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 9: ASADO EN OLLA -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🥘 Familiar</span>
+        <img src="IMAGEN/ASADO.jpg" alt="Asado en olla">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">ASADO EN OLLA</h2>
+        <p class="receta-description">
+          Plato tradicional muy consumido en comidas familiares y eventos.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes9', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes9" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Carne de res en trozos grandes</li>
+            <li>Papas</li>
+            <li>Yuca</li>
+            <li>Zanahorias</li>
+            <li>Maíz en mazorca</li>
+            <li>Repollo</li>
+            <li>Cebolla, ajo, sal, comino y hierbas</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 10: MASACO DE YUCA -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🥔 Acompañamiento</span>
+        <img src="IMAGEN/MASACO.jpg" alt="Masaco de yuca">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">MASACO DE YUCA</h2>
+        <p class="receta-description">
+          Uno de los platos más representativos de Bolivia.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes10', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes10" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Yuca cocida y machacada</li>
+            <li>Manteca de cerdo</li>
+            <li>Queso fresco</li>
+            <li>Cebolla</li>
+            <li>Ajo</li>
+            <li>Sal</li>
+            <li>A veces leche o caldo de carne</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 11: AREPA -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🌾 Diario</span>
+        <img src="IMAGEN/AREPA.jpg" alt="Arepa">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">AREPA</h2>
+        <p class="receta-description">
+          Bocadillo diario en las casas de Camiri y otras regiones.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes11', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes11" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Harina de maíz</li>
+            <li>Agua</li>
+            <li>Sal</li>
+            <li>Manteca</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECETA 12: CHURRASCO EN BOLIVIA -->
+    <article class="receta">
+      <div class="receta-image">
+        <span class="receta-tag">🥩 Carne</span>
+        <img src="IMAGEN/CHURRASCO.jpg" alt="Churrasco">
+      </div>
+      <div class="receta-content">
+        <h2 class="receta-title">CHURRASCO EN BOLIVIA</h2>
+        <p class="receta-description">
+          El churrasco boliviano es sencillo y respeta el sabor natural de la carne.
+        </p>
+        <button class="receta-btn" onclick="mostrarIngredientes('ingredientes12', this)">
+          Ver Ingredientes
+        </button>
+        <div id="ingredientes12" class="ingredientes">
+          <h3>📝 Ingredientes</h3>
+          <ul>
+            <li>Carne de res</li>
+            <li>Sal</li>
+            <li>Limón</li>
+            <li><strong>Acompañamientos:</strong></li>
+            <li>Yuca hervida</li>
+            <li>Arroz batido con queso</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p> 2026 ALMA Y SABOR - Recetas Bolivianas</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

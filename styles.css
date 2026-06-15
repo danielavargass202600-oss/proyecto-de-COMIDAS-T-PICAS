@@ -1,0 +1,395 @@
+/* ============================================
+   ESTILOS BASE
+============================================ */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ============================================
+   ENCABEZADO
+============================================ */
+
+header {
+  background: linear-gradient(135deg, #e2c856 0%, #d4b44a 100%);
+  color: #2d2d2d;
+  padding: 30px 15px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(226, 200, 86, 0.4);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+header p {
+  margin: 10px 0 0;
+  font-size: 1.1rem;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+/* ============================================
+   NAVEGACIÓN
+============================================ */
+
+nav {
+  background-color: #fff;
+  padding: 15px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+nav ul li a:hover {
+  background-color: #e2c856;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(226, 200, 86, 0.4);
+}
+
+/* ============================================
+   TARJETAS DE RECETAS
+============================================ */
+
+main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.receta {
+  background: #ffffff;
+  margin: 30px auto;
+  padding: 0;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  max-width: 800px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.receta:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+}
+
+/* CONTENEDOR DE IMAGEN */
+.receta-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background-color: #eee;
+}
+
+.receta-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.receta:hover .receta-image img {
+  transform: scale(1.08);
+}
+
+/* Degradado en la parte inferior de la imagen */
+.receta-image::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(to top, rgba(255,255,255,1), transparent);
+  pointer-events: none;
+}
+
+/* ETIQUETA DE LA RECETA */
+.receta-tag {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #e2c856;
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(226, 200, 86, 0.5);
+  z-index: 10;
+}
+
+/* CONTENIDO DE LA RECETA */
+.receta-content {
+  padding: 30px;
+}
+
+.receta-title {
+  margin: 0 0 15px;
+  font-size: 1.8rem;
+  color: #2d2d2d;
+  font-weight: 700;
+  border-bottom: 3px solid #e2c856;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.receta-description {
+  color: #666;
+  font-size: 1.05rem;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+/* ============================================
+   BOTÓN VER INGREDIENTES
+============================================ */
+
+.receta-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #e2c856 0%, #d4b44a 100%);
+  color: #2d2d2d;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(226, 200, 86, 0.3);
+}
+
+.receta-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(226, 200, 86, 0.5);
+}
+
+.receta-btn:active {
+  transform: scale(0.98);
+}
+
+/* ============================================
+   LISTA DE INGREDIENTES
+============================================ */
+
+.ingredientes {
+  display: none;
+  margin-top: 20px;
+  padding: 25px;
+  background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+  border-radius: 15px;
+  border-left: 5px solid #e2c856;
+}
+
+.ingredientes.visible {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ingredientes h3 {
+  margin: 0 0 20px;
+  color: #2d2d2d;
+  font-size: 1.3rem;
+}
+
+.ingredientes ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ingredientes li {
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+.ingredientes li:hover {
+  background: rgba(226, 200, 86, 0.1);
+  padding-left: 10px;
+  border-radius: 5px;
+}
+
+.ingredientes li:last-child {
+  border-bottom: none;
+}
+
+.ingredientes li::before {
+  content: '✓';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background-color: #e2c856;
+  color: #fff;
+  border-radius: 50%;
+  margin-right: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   PIE DE PÁGINA
+============================================ */
+
+footer {
+  background: linear-gradient(135deg, #2d2d2d 0%, #444444 100%);
+  color: #fff;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+footer a {
+  color: #e2c856;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   DISEÑO RESPONSIVE
+============================================ */
+
+@media (max-width: 768px) {
+  .receta-image {
+    height: 250px;
+  }
+  
+  .receta-content {
+    padding: 20px;
+  }
+  
+  .receta-title {
+    font-size: 1.5rem;
+  }
+  
+  header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+  
+  header p {
+    font-size: 0.95rem;
+  }
+  
+  nav ul li {
+    margin: 0 5px;
+  }
+  
+  nav ul li a {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+  
+  .receta-tag {
+    font-size: 0.7rem;
+    padding: 6px 12px;
+  }
+  
+  main {
+    padding: 10px;
+  }
+  
+  .receta {
+    margin: 20px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .receta-image {
+    height: 200px;
+  }
+  
+  .receta-title {
+    font-size: 1.3rem;
+  }
+  
+  .receta-description {
+    font-size: 0.95rem;
+  }
+  
+  .receta-btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .ingredientes {
+    padding: 15px;
+  }
+  
+  .ingredientes li {
+    font-size: 0.9rem;
+  }
+}
